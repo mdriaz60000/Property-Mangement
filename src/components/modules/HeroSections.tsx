@@ -4,7 +4,6 @@ import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import { motion } from 'framer-motion'
-
 import airbnb from "@/assets/hero/Group 39908.png";
 import booking from "@/assets/hero/Group 39909.png"
 import vrbo from "@/assets/hero/Group 39910.png"
